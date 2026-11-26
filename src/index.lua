@@ -1,0 +1,2 @@
+-- synth-runner — minimal Lua helper module
+-- Author: @5carle7dev
